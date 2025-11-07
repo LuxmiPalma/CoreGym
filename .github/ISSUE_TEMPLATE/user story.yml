@@ -7,4 +7,6 @@ body:
   - type: textarea
     id: user_story
     attributes:
-      label: Acceptance Criteria
+      label: Acceptance criteria
+    validations:
+      required: true
