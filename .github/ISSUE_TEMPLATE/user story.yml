@@ -1,0 +1,10 @@
+name: User Story
+description: Create a new user story
+title: "As a member, I want to... "
+labels:
+  - User Story
+body:
+  - type: textarea
+    id: user_story
+    attributes:
+      label: Acceptance Criteria
